@@ -1,0 +1,3 @@
+[submodule "doc/typst_templates"]
+	path = doc/typst_templates
+	url = git@github.com:Timur1232/typst_templates
